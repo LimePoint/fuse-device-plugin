@@ -1,14 +1,20 @@
 module fuse-device-plugin
 
-go 1.12
+go 1.25.0
 
 require (
 	github.com/fsnotify/fsnotify v1.5.1
-	github.com/gogo/protobuf v1.3.2 // indirect
-	golang.org/x/net v0.0.0-20211005001312-d4b1ae081e3b
-	golang.org/x/sys v0.0.0-20211004093028-2c5d950f24ef // indirect
-	golang.org/x/text v0.3.7 // indirect
-	google.golang.org/genproto v0.0.0-20211005153810-c76a74d43a8e // indirect
+	golang.org/x/net v0.56.0
 	google.golang.org/grpc v1.41.0
 	k8s.io/kubernetes v1.14.6
+)
+
+require (
+	github.com/gogo/protobuf v1.3.2 // indirect
+	github.com/golang/protobuf v1.5.2 // indirect
+	github.com/google/go-cmp v0.6.0 // indirect
+	golang.org/x/sys v0.46.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
+	google.golang.org/genproto v0.0.0-20211005153810-c76a74d43a8e // indirect
+	google.golang.org/protobuf v1.27.1 // indirect
 )
